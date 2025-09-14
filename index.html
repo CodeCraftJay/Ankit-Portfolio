@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Portfolio - Web Developer</title>
+    <style>
+        /* Remove any existing header background styles */
+        .header {
+            background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+                            url('./ab.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            height: 80vh;
+            width: 100%;
+        }
+
+        body {
+            background-image: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.95)),
+                            url('./ab.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        /* Make sure content is visible */
+        .main-column, .side-column {
+            background-color: rgba(20,20,20,0.8);
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!-- Rest of your HTML remains the same -->
+</body>
+</html>
+
+<body>
+    <!-- Header with Dynamic Background -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Welcome to My Tech Journey</h1>
+            <p class="header-subtitle">Web Developer & Innovation Enthusiast</p>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="main-container">
+        <!-- Primary Content Column -->
+        <div class="main-column">
+            <!-- About Me Section -->
+            <section class="section">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <img src="./bg.jpg" alt="Profile Photo" class="profile-photo">
+                    <div class="about-text">
+                        <p>Passionate web developer specializing in creating responsive, user-centric digital experiences. With a keen eye for design and technical expertise, I transform complex ideas into elegant, functional web solutions.</p>
+                        <p>Currently expanding my horizons in technology and innovation at IIIT Sri City, where I'm committed to pushing the boundaries of web development.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Academic Details Section -->
+            <section class="section">
+                <h2 class="section-title">Academic Journey</h2>
+                <table id="academicTable" class="academic-table">
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institution</th>
+                            <th>Duration</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Tech in Computer Science</td>
+                            <td>IIIT Sri City</td>
+                            <td>2023-2027</td>
+                            <td>
+                                <button onclick="editRow(this)">Edit</button>
+                                <button onclick="deleteRow(this)">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button onclick="addNewRow()" class="add-btn">Add Educational Entry</button>
+            </section>
+
+            <!-- Skills and Expertise -->
+            <section class="section">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="skills-container">
+                    <div class="skill-chip">HTML5</div>
+                    <div class="skill-chip">CSS3</div>
+                    <div class="skill-chip">JavaScript</div>
+                    <div class="skill-chip">React</div>
+                    <div class="skill-chip">Node.js</div>
+                    <div class="skill-chip">UI/UX Design</div>
+                </div>
+            </section>
+
+            <!-- Extracurricular Activities -->
+            <section class="section">
+                <h2 class="section-title">Professional Development</h2>
+                <ul class="activities-list">
+                    <li>Technical Club Lead (2022-2023)</li>
+                    <li>Web Development Workshop Instructor</li>
+                    <li>Open Source Contributor</li>
+                    <li>Hackathon Participant & Winner</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- In your main-column or a new projects section -->
+<section class="section">
+    <h2 class="section-title">Featured Project</h2>
+    <div class="project-showcase">
+        <div class="project-header">
+            <h3>CargoLink - Logistics Bidding Platform</h3>
+            <span class="project-date">Semester 3 Team Project (2023)</span>
+        </div>
+        
+        <div class="project-content">
+            <div class="project-image">
+                <img src="cargolink-screenshot.jpg" alt="CargoLink interface screenshot">
+            </div>
+            
+            <div class="project-details">
+                <h4>Project Description:</h4>
+                <p>A logistics platform connecting shippers with transporters through a competitive bidding system. Developed as part of our 3rd semester coursework with a team of 4 members.</p>
+                
+                <h4>Key Features:</h4>
+                <ul class="project-features">
+                    <li>Two-way bidding system for logistics services</li>
+                    <li>User authentication for shippers and transporters</li>
+                    <li>SQLite database integration</li>
+                    <li>EJS templating for server-side rendering</li>
+                    <li>Basic CRUD operations for shipment management</li>
+                </ul>
+                
+                <h4>Technologies Used:</h4>
+                <div class="tech-stack">
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill">Express</span>
+                    <span class="tech-pill">EJS</span>
+                    <span class="tech-pill">SQLite</span>
+                    <span class="tech-pill">Bootstrap</span>
+                </div>
+                
+                <div class="project-links">
+                    <a href="[GitHub URL]" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                    <a href="[Live Demo URL]" class="project-link" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://portfolio.com" target="_blank">Portfolio</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+</html>
+
